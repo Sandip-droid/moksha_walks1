@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Moksha Walks">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6B1A1A"/>
+      <stop offset="55%" stop-color="#420A0A"/>
+      <stop offset="100%" stop-color="#220505"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="16" y1="12" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF8F0"/>
+      <stop offset="40%" stop-color="#F3E5AB"/>
+      <stop offset="75%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#FF9933"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="32" cy="28" r="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF9933" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FF9933" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <rect x="3" y="3" width="58" height="58" rx="12" fill="none" stroke="url(#gold)" stroke-width="1.8" opacity="0.85"/>
+  <circle cx="32" cy="30" r="20" fill="url(#glow)"/>
+  <circle cx="32" cy="30" r="17" fill="none" stroke="#D4AF37" stroke-width="1" opacity="0.35"/>
+  <text x="32" y="40" text-anchor="middle" font-size="26" fill="url(#gold)" font-family="Georgia, 'Times New Roman', serif" font-weight="400">P</text>
+  <path d="M32 46c-2 0-3.5 1.2-3.5 2.8 0 1.2 1.2 2 3.5 3.4 2.3-1.4 3.5-2.2 3.5-3.4C35.5 47.2 34 46 32 46z" fill="#FF9933" opacity="0.95"/>
+  <ellipse cx="32" cy="44.5" rx="2.2" ry="3.2" fill="#FFB866" opacity="0.9"/>
+</svg>
